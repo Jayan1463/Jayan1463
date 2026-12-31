@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 114" font-family="Arial, sans-serif" text-anchor="middle">
 <rect width="700" height="114" rx="8" fill="#1a1b27"/>
-<text x="87.5" y="41" fill="#bb9af7" font-size="30" font-weight="bold">6</text>
+<text x="87.5" y="41" fill="#bb9af7" font-size="30" font-weight="bold">7</text>
 <text x="87.5" y="65" fill="#c0caf5" font-size="16">Current streak</text>
-<text x="262.5" y="41" fill="#bb9af7" font-size="30" font-weight="bold">7</text>
+<text x="262.5" y="41" fill="#bb9af7" font-size="30" font-weight="bold">20</text>
 <text x="262.5" y="65" fill="#c0caf5" font-size="16">Best streak</text>
-<text x="437.5" y="41" fill="#bb9af7" font-size="30" font-weight="bold">68</text>
+<text x="437.5" y="41" fill="#bb9af7" font-size="30" font-weight="bold">128</text>
 <text x="437.5" y="65" fill="#c0caf5" font-size="16">Active days</text>
 <text x="612.5" y="41" fill="#bb9af7" font-size="30" font-weight="bold">8</text>
 <text x="612.5" y="65" fill="#c0caf5" font-size="16">Followers</text>
-<text x="350" y="97" fill="#73daca" font-size="14">365 days ending 2026-12-30 · Streaks in days</text>
+<text x="350" y="97" fill="#73daca" font-size="14">365 days ending 2026-12-31 · Streaks in days</text>
 </svg>
